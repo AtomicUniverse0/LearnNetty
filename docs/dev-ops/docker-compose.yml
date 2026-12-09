@@ -1,3 +1,5 @@
+name: learn-middleware
+
 services:
   mysql:
     image: mysql:8.0.32
